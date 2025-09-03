@@ -1,0 +1,2 @@
+# docsearch-buddy
+Optional
